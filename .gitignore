@@ -1,0 +1,11 @@
+target/
+*.exe
+# việc cần nhắc của riêng máy này
+nhac-viec.json
+nhac-viec.tam
+*.log
+
+# chỉ dùng trên máy tôi
+ban-1/
+thu.ps1
+thu-dong.ps1
